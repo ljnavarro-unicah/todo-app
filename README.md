@@ -396,3 +396,11 @@ class _HomePageState extends State<HomePage> {
   }
 }
 
+
+
+
+## TAREA
+-Agregar un campo de descripcion y de fecha en las tareas
+-Agregar un icono a la par de la funcion de eliminar (Al dar clic muestra la descripcion/detalle de esa tarea).
+-Al dar clic en eliminar crear funcion para confirmar
+
